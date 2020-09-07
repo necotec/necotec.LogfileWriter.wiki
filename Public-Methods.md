@@ -22,5 +22,5 @@ This method returns the name of the logfile.
 `bool DoLog(std::string logtext); | bool DoLog(std::string logtext, LogLevel logLevel);`
 With this method you can write text to your logfile. This method do not use a loglevel argument. if you want an loglevel, you can use `bool DoLog(std::string logtext, LogLevel logLevel);`. 
 
-`std::string BoolToString(bool b);``
+`std::string BoolToString(bool b);`
 With that method you can get a true or false as a string.
